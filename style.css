@@ -893,3 +893,10 @@ footer {
         justify-content: center;
     }
 }
+
+/* Fix: Show all website content */
+.reveal {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
